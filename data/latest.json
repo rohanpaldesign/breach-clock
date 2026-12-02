@@ -1,11 +1,11 @@
 {
- "checked": "2026-11-30T18:45Z",
+ "checked": "2026-12-02T01:41Z",
  "counts": {
-  "breaches": 21,
-  "accounts": 141588434,
+  "breaches": 20,
+  "accounts": 139034835,
   "flaws": 14
  },
- "kevTotal": 1808,
+ "kevTotal": 1810,
  "breaches": [
   {
    "name": "Careers360",
