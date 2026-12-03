@@ -1,12 +1,29 @@
 {
- "checked": "2026-12-02T01:41Z",
+ "checked": "2026-12-03T06:38Z",
  "counts": {
-  "breaches": 20,
-  "accounts": 139034835,
+  "breaches": 21,
+  "accounts": 139746297,
   "flaws": 14
  },
  "kevTotal": 1810,
  "breaches": [
+  {
+   "name": "BreachForums (2026)",
+   "domain": "bf.st",
+   "happened": "2026-12-01",
+   "added": "2026-12-02",
+   "accounts": 711462,
+   "data": [
+    "Email addresses",
+    "Forum posts",
+    "Passwords",
+    "Private messages",
+    "Usernames"
+   ],
+   "about": "In December 2026, a recent incarnation of the BreachForums hacking forum was breached by a rival forum and its data published publicly. The data included 711k unique email addresses belonging to both registered users and individuals whose data appeared in forum posts and private messages. Registered user records also…",
+   "why": "711K accounts · passwords exposed",
+   "url": "https://haveibeenpwned.com/Breach/BreachForums2026"
+  },
   {
    "name": "Careers360",
    "domain": "careers360.com",
@@ -94,24 +111,6 @@
    "about": "In August 2026, Manchester Airports Group (MAG) disclosed a data breach impacting their services. The incident was later claimed by the FulcrumSec hacking group, who subsequently published email addresses and phone numbers relating to 8.8M customers of Manchester, Stansted and East Midlands airports. The data…",
    "why": "8.8M accounts",
    "url": "https://haveibeenpwned.com/Breach/ManchesterAirportsGroup"
-  },
-  {
-   "name": "Questel",
-   "domain": "questel.com",
-   "happened": "2026-08-01",
-   "added": "2026-09-01",
-   "accounts": 1226209,
-   "data": [
-    "Email addresses",
-    "Employers",
-    "Job titles",
-    "Names",
-    "Phone numbers",
-    "Physical addresses"
-   ],
-   "about": "In August 2026, the French intellectual property software and services company Questel was the target of a ShinyHunters \"pay or leak\" extortion campaign. The group subsequently published an extensive corpus of data they alleged was obtained from the company, largely comprising corporate contact information associated…",
-   "why": "1.2M accounts",
-   "url": "https://haveibeenpwned.com/Breach/Questel"
   }
  ],
  "flaws": [
