@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-03T06:38Z",
+ "checked": "2026-12-04T14:31Z",
  "counts": {
   "breaches": 21,
   "accounts": 139746297,
-  "flaws": 14
+  "flaws": 13
  },
- "kevTotal": 1810,
+ "kevTotal": 1811,
  "breaches": [
   {
    "name": "BreachForums (2026)",
