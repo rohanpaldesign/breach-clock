@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-08T17:53Z",
+ "checked": "2026-12-09T20:15Z",
  "counts": {
   "breaches": 21,
   "accounts": 413196770,
-  "flaws": 13
+  "flaws": 15
  },
- "kevTotal": 1815,
+ "kevTotal": 1819,
  "breaches": [
   {
    "name": "DoorDash (2026)",
@@ -113,6 +113,32 @@
  ],
  "flaws": [
   {
+   "cve": "CVE-2026-142748",
+   "title": "Microsoft .NET Framework",
+   "vendor": "Microsoft",
+   "product": ".NET Framework",
+   "name": "Microsoft .NET Framework Code Injection Vulnerability",
+   "added": "2026-12-09",
+   "about": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
+   "ransomware": false,
+   "who": "Affects anyone using Microsoft .NET Framework",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+  },
+  {
+   "cve": "CVE-2026-131530",
+   "title": "Cisco Secure Email Gateway",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "added": "2026-12-09",
+   "about": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which…",
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
+   "ransomware": false,
+   "who": "Affects anyone using Cisco Secure Email Gateway",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+  },
+  {
    "cve": "CVE-2026-145693",
    "title": "Microsoft Exchange Server",
    "vendor": "Microsoft",
@@ -163,32 +189,6 @@
    "ransomware": false,
    "who": "Affects anyone using Apache Roller",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448"
-  },
-  {
-   "cve": "CVE-2026-123890",
-   "title": "Broadcom VMware vCenter",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter",
-   "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-11-20",
-   "about": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.",
-   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
-   "ransomware": false,
-   "who": "Affects anyone using Broadcom VMware vCenter",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890"
-  },
-  {
-   "cve": "CVE-2025-42884",
-   "title": "SAP NetWeaver",
-   "vendor": "SAP",
-   "product": "NetWeaver",
-   "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-   "added": "2026-11-20",
-   "about": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
-   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
-   "ransomware": false,
-   "who": "Affects anyone using SAP NetWeaver",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-42884"
   }
  ]
 }
