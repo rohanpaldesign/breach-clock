@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-10T22:11Z",
+ "checked": "2026-12-11T23:02Z",
  "counts": {
   "breaches": 21,
   "accounts": 413196770,
-  "flaws": 20
+  "flaws": 17
  },
- "kevTotal": 1825,
+ "kevTotal": 1826,
  "breaches": [
   {
    "name": "DoorDash (2026)",
