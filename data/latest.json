@@ -1,12 +1,30 @@
 {
- "checked": "2026-12-11T23:02Z",
+ "checked": "2026-12-12T21:48Z",
  "counts": {
-  "breaches": 21,
-  "accounts": 413196770,
+  "breaches": 22,
+  "accounts": 413466497,
   "flaws": 17
  },
  "kevTotal": 1826,
  "breaches": [
+  {
+   "name": "Fnatic",
+   "domain": "fnatic.com",
+   "happened": "2026-12-11",
+   "added": "2026-12-12",
+   "accounts": 269727,
+   "data": [
+    "Dates of birth",
+    "Email addresses",
+    "Geographic locations",
+    "Passwords",
+    "Purchases",
+    "Social media profiles"
+   ],
+   "about": "In December 2026, the esports organisation Fnatic suffered a data breach that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases and, for some accounts, hashed passwords. Fnatic confirmed the exposure of…",
+   "why": "270K accounts · passwords exposed",
+   "url": "https://haveibeenpwned.com/Breach/Fnatic"
+  },
   {
    "name": "DoorDash (2026)",
    "domain": "doordash.com",
@@ -93,22 +111,6 @@
    "about": "In August 2026, the digital health company Sharecare was the target of a ShinyHunters \"pay or leak\" extortion campaign. The group subsequently published data it claimed was taken from Sharecare's systems, containing 318k unique email addresses. Most of the data consisted of B2B sales and marketing records with names…",
    "why": "318K accounts · government IDs exposed",
    "url": "https://haveibeenpwned.com/Breach/Sharecare"
-  },
-  {
-   "name": "Chess.com (2026)",
-   "domain": "chess.com",
-   "happened": "2026-08-03",
-   "added": "2026-09-13",
-   "accounts": 4653212,
-   "data": [
-    "Email addresses",
-    "Geographic locations",
-    "Names",
-    "Usernames"
-   ],
-   "about": "In August 2026, millions of records allegedly sourced from Chess.com were posted online. The data contained 7.3M rows with 4.6M unique email addresses, along with usernames, names, countries and data relating to users' Chess.com accounts. Analysis of the data suggested it had been obtained by scraping. When loaded…",
-   "why": "4.7M accounts",
-   "url": "https://haveibeenpwned.com/Breach/Chess2026"
   }
  ],
  "flaws": [
