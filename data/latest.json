@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-15T00:59Z",
+ "checked": "2026-12-16T02:02Z",
  "counts": {
   "breaches": 22,
   "accounts": 413466497,
-  "flaws": 16
+  "flaws": 17
  },
- "kevTotal": 1826,
+ "kevTotal": 1828,
  "breaches": [
   {
    "name": "Fnatic",
@@ -115,6 +115,19 @@
  ],
  "flaws": [
   {
+   "cve": "CVE-2026-123903",
+   "title": "Broadcom VMware vCenter Server",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "added": "2026-12-15",
+   "about": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator…",
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
+   "ransomware": false,
+   "who": "Affects anyone using Broadcom VMware vCenter Server",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+  },
+  {
    "cve": "CVE-2026-147577",
    "title": "Fortinet FortiAnalyzer and FortiManager",
    "vendor": "Fortinet",
@@ -178,19 +191,6 @@
    "ransomware": false,
    "who": "Affects anyone using Meta Platforms WhatsApp",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
-  },
-  {
-   "cve": "CVE-2026-52910",
-   "title": "Linux Kernel",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-   "added": "2026-12-09",
-   "about": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate…",
-   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
-   "ransomware": false,
-   "who": "Affects anyone using Linux Kernel",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
   }
  ]
 }
