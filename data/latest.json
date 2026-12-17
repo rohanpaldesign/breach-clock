@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-16T02:02Z",
+ "checked": "2026-12-17T12:38Z",
  "counts": {
   "breaches": 22,
   "accounts": 413466497,
-  "flaws": 17
+  "flaws": 27
  },
- "kevTotal": 1828,
+ "kevTotal": 1850,
  "breaches": [
   {
    "name": "Fnatic",
@@ -115,82 +115,82 @@
  ],
  "flaws": [
   {
-   "cve": "CVE-2026-123903",
-   "title": "Broadcom VMware vCenter Server",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "added": "2026-12-15",
-   "about": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator…",
+   "cve": "CVE-2022-32793",
+   "title": "Apple products",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "about": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
    "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
    "ransomware": false,
-   "who": "Affects anyone using Broadcom VMware vCenter Server",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+   "who": "Affects anyone using Apple products",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
   },
   {
-   "cve": "CVE-2026-147577",
-   "title": "Fortinet FortiAnalyzer and FortiManager",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "added": "2026-12-10",
-   "about": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+   "cve": "CVE-2022-26771",
+   "title": "Apple products",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "about": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
    "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
    "ransomware": false,
-   "who": "Affects anyone using Fortinet FortiAnalyzer and FortiManager",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+   "who": "Affects anyone using Apple products",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
   },
   {
-   "cve": "CVE-2026-0342",
-   "title": "Palo Alto Networks PAN-OS",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "added": "2026-12-10",
-   "about": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+   "cve": "CVE-2024-3157",
+   "title": "Google Chrome and Chromium browsers",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "about": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but…",
    "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
    "ransomware": false,
-   "who": "Affects anyone using Palo Alto Networks PAN-OS",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+   "who": "Affects anyone using Google Chrome and Chromium browsers",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
   },
   {
-   "cve": "CVE-2026-105519",
-   "title": "Microsoft Windows",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "added": "2026-12-10",
-   "about": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access…",
+   "cve": "CVE-2026-120017",
+   "title": "SAP NetWeaver AS ABAP and ABAP Platform",
+   "vendor": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "added": "2026-12-16",
+   "about": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full…",
    "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
    "ransomware": false,
-   "who": "Affects anyone using Microsoft Windows",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+   "who": "Affects anyone using SAP NetWeaver AS ABAP and ABAP Platform",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
   },
   {
-   "cve": "CVE-2026-142748",
-   "title": "Microsoft .NET Framework",
-   "vendor": "Microsoft",
-   "product": ".NET Framework",
-   "name": "Microsoft .NET Framework Code Injection Vulnerability",
-   "added": "2026-12-09",
-   "about": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
-   "ransomware": true,
-   "who": "Used in ransomware attacks",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
-  },
-  {
-   "cve": "CVE-2026-23871",
-   "title": "Meta Platforms WhatsApp",
-   "vendor": "Meta Platforms",
-   "product": "WhatsApp",
-   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "added": "2026-12-09",
-   "about": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+   "cve": "CVE-2025-54249",
+   "title": "Adobe Experience Manager",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-16",
+   "about": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
    "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
    "ransomware": false,
-   "who": "Affects anyone using Meta Platforms WhatsApp",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+   "who": "Affects anyone using Adobe Experience Manager",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
+  },
+  {
+   "cve": "CVE-2024-38474",
+   "title": "Apache HTTP Server",
+   "vendor": "Apache",
+   "product": "HTTP Server",
+   "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "added": "2026-12-16",
+   "about": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability…",
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
+   "ransomware": false,
+   "who": "Affects anyone using Apache HTTP Server",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
   }
  ]
 }
