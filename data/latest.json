@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-17T12:38Z",
+ "checked": "2026-12-18T12:14Z",
  "counts": {
-  "breaches": 22,
-  "accounts": 413466497,
+  "breaches": 21,
+  "accounts": 413098079,
   "flaws": 27
  },
- "kevTotal": 1850,
+ "kevTotal": 1853,
  "breaches": [
   {
    "name": "Fnatic",
