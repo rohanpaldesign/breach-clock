@@ -1,12 +1,30 @@
 {
- "checked": "2026-12-19T11:41Z",
+ "checked": "2026-12-20T11:48Z",
  "counts": {
-  "breaches": 21,
-  "accounts": 413098079,
+  "breaches": 22,
+  "accounts": 414146366,
   "flaws": 25
  },
  "kevTotal": 1861,
  "breaches": [
+  {
+   "name": "Nestlé",
+   "domain": "nestle.com",
+   "happened": "2026-12-07",
+   "added": "2026-12-20",
+   "accounts": 1048287,
+   "data": [
+    "Email addresses",
+    "Employers",
+    "Geographic locations",
+    "Job titles",
+    "Names",
+    "Phone numbers"
+   ],
+   "about": "In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé. The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external guest accounts. The data included over 1M unique email addresses along with…",
+   "why": "1.0M accounts",
+   "url": "https://haveibeenpwned.com/Breach/Nestle"
+  },
   {
    "name": "Fnatic",
    "domain": "fnatic.com",
@@ -93,24 +111,6 @@
    "about": "In November 2026, an unauthorised party claimed to have obtained data from the music distributor for independent artists, Too Lost. The data contained 724k unique email addresses belonging to artists, their collaborators and fans. Some records also contained bcrypt password hashes, while a small subset included…",
    "why": "724K accounts · driver's licences, government IDs, partial card numbers exposed",
    "url": "https://haveibeenpwned.com/Breach/TooLost"
-  },
-  {
-   "name": "Sharecare",
-   "domain": "sharecare.com",
-   "happened": "2026-08-12",
-   "added": "2026-10-12",
-   "accounts": 318185,
-   "data": [
-    "Dates of birth",
-    "Email addresses",
-    "Employers",
-    "Genders",
-    "Government issued IDs",
-    "Job titles"
-   ],
-   "about": "In August 2026, the digital health company Sharecare was the target of a ShinyHunters \"pay or leak\" extortion campaign. The group subsequently published data it claimed was taken from Sharecare's systems, containing 318k unique email addresses. Most of the data consisted of B2B sales and marketing records with names…",
-   "why": "318K accounts · government IDs exposed",
-   "url": "https://haveibeenpwned.com/Breach/Sharecare"
   }
  ],
  "flaws": [
