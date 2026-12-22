@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-21T14:36Z",
+ "checked": "2026-12-22T13:42Z",
  "counts": {
-  "breaches": 22,
-  "accounts": 414146366,
+  "breaches": 21,
+  "accounts": 404349628,
   "flaws": 21
  },
  "kevTotal": 1861,
