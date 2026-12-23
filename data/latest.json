@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-22T13:42Z",
+ "checked": "2026-12-23T13:21Z",
  "counts": {
   "breaches": 21,
   "accounts": 404349628,
-  "flaws": 21
+  "flaws": 22
  },
- "kevTotal": 1861,
+ "kevTotal": 1863,
  "breaches": [
   {
    "name": "Nestlé",
@@ -115,6 +115,19 @@
  ],
  "flaws": [
   {
+   "cve": "CVE-2026-145459",
+   "title": "Apple iOS and iPadOS",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "added": "2026-12-22",
+   "about": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
+   "ransomware": false,
+   "who": "Affects anyone using Apple iOS and iPadOS",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+  },
+  {
    "cve": "CVE-2022-32793",
    "title": "Apple products",
    "vendor": "Apple",
@@ -178,19 +191,6 @@
    "ransomware": false,
    "who": "Affects anyone using Adobe Experience Manager",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
-  },
-  {
-   "cve": "CVE-2024-38474",
-   "title": "Apache HTTP Server",
-   "vendor": "Apache",
-   "product": "HTTP Server",
-   "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-   "added": "2026-12-16",
-   "about": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability…",
-   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
-   "ransomware": false,
-   "who": "Affects anyone using Apache HTTP Server",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
   }
  ]
 }
