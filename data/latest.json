@@ -1,12 +1,30 @@
 {
- "checked": "2026-12-23T13:21Z",
+ "checked": "2026-12-24T13:29Z",
  "counts": {
-  "breaches": 21,
-  "accounts": 404349628,
+  "breaches": 22,
+  "accounts": 408920831,
   "flaws": 22
  },
- "kevTotal": 1863,
+ "kevTotal": 1867,
  "breaches": [
+  {
+   "name": "Stanley Black & Decker",
+   "domain": "stanleyblackanddecker.com",
+   "happened": "2026-12-17",
+   "added": "2026-12-23",
+   "accounts": 4571203,
+   "data": [
+    "Email addresses",
+    "Names",
+    "Phone numbers",
+    "Physical addresses",
+    "Support tickets",
+    "Warranty claims"
+   ],
+   "about": "In December 2026, the Redwire extortion group claimed to have breached tool manufacturer Stanley Black & Decker, the parent company of brands including DeWalt, Craftsman and Black+Decker. Redwire subsequently published over 7M support tickets and 9M customer records allegedly sourced from the company's global Zendesk…",
+   "why": "4.6M accounts",
+   "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker"
+  },
   {
    "name": "Nestlé",
    "domain": "nestle.com",
@@ -93,24 +111,6 @@
    "about": "In November 2026, data allegedly taken from the Indian education and careers platform Careers360 appeared on a public hacking forum. The 22M records included 3.6M unique email addresses alongside names, phone numbers, genders and caste categories, and most also contained students' entrance exam results, including…",
    "why": "3.6M accounts",
    "url": "https://haveibeenpwned.com/Breach/Careers360"
-  },
-  {
-   "name": "Too Lost",
-   "domain": "toolost.com",
-   "happened": "2026-11-02",
-   "added": "2026-11-20",
-   "accounts": 724323,
-   "data": [
-    "Dates of birth",
-    "Driver's licenses",
-    "Email addresses",
-    "Government issued IDs",
-    "IP addresses",
-    "Names"
-   ],
-   "about": "In November 2026, an unauthorised party claimed to have obtained data from the music distributor for independent artists, Too Lost. The data contained 724k unique email addresses belonging to artists, their collaborators and fans. Some records also contained bcrypt password hashes, while a small subset included…",
-   "why": "724K accounts · driver's licences, government IDs, partial card numbers exposed",
-   "url": "https://haveibeenpwned.com/Breach/TooLost"
   }
  ],
  "flaws": [
